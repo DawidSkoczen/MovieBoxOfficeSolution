@@ -1,0 +1,16 @@
+# Python and environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+
+# Data outputs and caches
+data/output/*
+!data/output/
+!data/output/omdb_cache.json
